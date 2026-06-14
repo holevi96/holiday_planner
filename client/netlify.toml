@@ -1,0 +1,12 @@
+# Netlify config a frontendhez.
+# A VITE_API_URL-t a Netlify UI-ban (Site settings → Environment variables) állítsd be
+# az API URL-jére, pl. https://holiday-planner-api.onrender.com
+[build]
+  command = "npm install && npm run build"
+  publish = "dist"
+
+# SPA fallback — minden útvonal az index.html-re
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
